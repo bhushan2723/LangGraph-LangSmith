@@ -1,0 +1,62 @@
+# # Core AI Framework
+# langgraph>=0.2.0
+# langchain>=0.3.0
+# langchain-groq>=0.2.0
+# langsmith>=0.1.0
+
+# # Web UI
+# streamlit>=1.40.0
+
+# # PDF Processing
+# pymupdf>=1.24.2
+
+# # Data Validation
+# pydantic>=2.5.0
+# pydantic-settings>=2.1.0
+
+# # Utilities
+# python-dotenv>=1.0.1
+# tenacity>=8.2.0
+# structlog>=24.1.0
+# pyyaml>=6.0
+
+# # Security
+# cryptography>=41.0.0
+
+
+
+
+
+# Core AI Framework
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-groq>=0.2.0
+langsmith>=0.1.0
+
+# Web UI
+streamlit>=1.40.0
+
+# PDF Processing
+pymupdf>=1.24.2
+
+# Data Validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Utilities
+python-dotenv>=1.0.1
+tenacity>=8.2.0
+structlog>=24.1.0
+pyyaml>=6.0
+
+# Security
+cryptography>=41.0.0
+
+# Voice Support (Open Source)
+speechrecognition>=3.10.0
+pyttsx3>=2.90
+pyaudio>=0.2.11
+
+# Windows Speech Support (Optional but recommended)
+pywin32>=306
+comtypes>=1.2.0
